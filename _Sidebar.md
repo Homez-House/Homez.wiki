@@ -9,3 +9,5 @@
 - [최종 발표 자료](final-ppt)
 
 **[3️⃣ 실행 화면](project-live)**
+
+**[4️⃣ 프로젝트 UCC](https://drive.google.com/file/d/1NL10mnvMxSeM3yZI4e1DO92Qi--eJJ03/view?usp=sharing)**

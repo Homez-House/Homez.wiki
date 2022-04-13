@@ -2,7 +2,7 @@
 
 **[1️⃣ Database 구성](database)**
 
-**[2️⃣ 산출물](documents)**
+**2️⃣ 산출물**
 - [요구 조건 명세서](requirements)
 - [서비스 흐름도](service-flow)
 - [프로젝트 일정관리](DBS)
